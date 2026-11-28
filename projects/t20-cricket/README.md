@@ -1,8 +1,8 @@
 # T20 International Cricket Analytics
 
-The [main notebook](T20_Big_Data_Analytics.ipynb) is the implementation. It includes the code, worked examples, figures, printed rules and measured results. Open it with Jupyter to review the saved outputs.
+The [main notebook](t20-cricket-analytics.ipynb) is the implementation. It includes the code, worked examples, figures, printed rules and measured results. Open it with Jupyter to review the saved outputs.
 
-The project includes the [final report](CS23I1053_Big_Data_Endsem_Report.pdf) and its [editable LaTeX source](report/).
+The project includes the [final report](t20-cricket-analytics-report.pdf) and its [editable LaTeX source](report/).
 
 ## Dataset
 
@@ -17,7 +17,7 @@ Use CPython 3.11 and OpenJDK 17. From the project root in PowerShell, run the co
 ```powershell
 py -3.11 -m venv .venv
 & '.\.venv\Scripts\python.exe' -m pip install -r requirements.txt
-& '.\.venv\Scripts\jupyter-execute.exe' --inplace --timeout=1800 T20_Big_Data_Analytics.ipynb
+& '.\.venv\Scripts\jupyter-execute.exe' --inplace --timeout=1800 t20-cricket-analytics.ipynb
 ```
 
 For interactive review, open the notebook in your Jupyter editor.

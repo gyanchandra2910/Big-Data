@@ -1,14 +1,14 @@
 {
   "../data/bank-full.csv": "d1513ec63b385506f7cfce9f2c5caa9fe99e7ba4e8c3fa264b3aaf0f849ed32d",
   "../data/chess.txt": "a12ea887df58a396709430af5bf0a9a32d1f6eba8e7c13dd41f28b98572c5db2",
-  "Naive_Bayes_and_Clustering_Gyan_Chandra_CS23I1053.ipynb": "c14535f1144fcafa57b3848f860e53770e10680a05173a5b6789f1d6c184f692",
-  "Naive_Bayes_and_Clustering_Report_Gyan_Chandra_CS23I1053.pdf": "09f2e48b912d5e4d01048a82b6add40dc918343ba2a614d262dc5d54d08dae34",
-  "README.md": "d7c8e5c978a797c028a9f47bf6a31cf831e663c4947da0b2c4939f77afe374b7",
+  "README.md": "6bdd801b3bac56ccd8402f3e42959440a49b9cdb12ea7b4470216981276a9e75",
   "SOURCES.md": "0e55be9635485f712c18858db153f8fdb9ee3db67514d90379ba4cece74926aa",
   "data/kr-vs-kp.data": "70a5540902b4063d3977d3e820ac5b9fe5624eb5d93709eee5d50d7a94fca205",
   "data/kr-vs-kp.names": "491da0e0a8756fb8553c62d7eb3bd95333db1ccd5c62819f0e43f92aad614d72",
   "data/synthetic_blobs.csv": "d8bb26f716c758cb319b4370ade9413f9d46d4669b6828efa9e09a5b3eccf062",
   "data/synthetic_moons.csv": "531353e5dcf81d152cbb38168818785628493b16ea637aa8bade3b1d16118e0b",
+  "naive-bayes-and-clustering-report.pdf": "09f2e48b912d5e4d01048a82b6add40dc918343ba2a614d262dc5d54d08dae34",
+  "naive-bayes-and-clustering.ipynb": "c14535f1144fcafa57b3848f860e53770e10680a05173a5b6789f1d6c184f692",
   "requirements.txt": "da918eafce3f82b730e430d34ee6ac038050c9819d76424cdad6ac2362b3efe8",
   "results/bank_cv.csv": "ad0ce185c0778d85fb816f6022be7da8d4890b6a0c6212bb2b58f1160875e523",
   "results/bank_majority_classification_report.txt": "361c7054ac18fbae884ae66ca18f1fb78aca98a8de278ebdac32d1cca620b389",
@@ -48,5 +48,5 @@
   "results/summary.json": "97198b236b44223bf63985cf443afcad8c165a7e5e113eb912942e5d509d6275",
   "results/synthetic_cluster_assignments.csv": "57a59f11b04260aef6da3d852a6b89772b61186b4337c79d26cc179a93ae4470",
   "results/synthetic_scaled.npy": "03be629b1ee532b3b0bdfcd4561548a7252cd0aee4a7d6effffb30be3bde139f",
-  "run_notebook.py": "397d4b51f81f579477efc9e7061c6f81d4aedf8262ac95c80733e55725e7ec0f"
+  "run_notebook.py": "c7d7a4ff8a334aa71905bf2f0088cee8d005d0e184cd2c4d091d06d4ee9cda41"
 }

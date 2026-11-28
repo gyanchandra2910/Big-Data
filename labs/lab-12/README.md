@@ -4,8 +4,8 @@ Gyan Chandra · CS23I1053 · IIITDM Kancheepuram
 
 ## Contents
 
-- [Executed notebook](Lab_12_Gyan_Chandra_CS23I1053.ipynb) for Questions 1–4
-- [Lab report](Lab_12_Report_Gyan_Chandra_CS23I1053.pdf) with results and figures
+- [Executed notebook](genetic-algorithms-and-spark.ipynb) for Questions 1–4
+- [Lab report](genetic-algorithms-and-spark-report.pdf) with results and figures
 - [Original FIMI Chess transactions](../data/chess.txt)
 - [Python dependencies](requirements.txt)
 

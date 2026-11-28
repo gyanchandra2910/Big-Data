@@ -21,7 +21,7 @@ __pycache__/
 *.tmp
 
 # LaTeX build products (editable sources and original figures stay available)
-/Report_LaTeX/build/
+/report/build/
 *.aux
 *.log
 *.out
@@ -33,7 +33,7 @@ __pycache__/
 /sources/
 /attachments/
 *.pdf
-!/Project_Report.pdf
+!/network-traffic-report.pdf
 *.zip
 *.ppt
 *.pptx

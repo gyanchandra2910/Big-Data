@@ -4,8 +4,8 @@ Gyan Chandra | CS23I1053 | CS5004 | IIITDM Kancheepuram
 
 ## Contents
 
-- Executed notebook: `Naive_Bayes_and_Clustering_Gyan_Chandra_CS23I1053.ipynb`
-- PDF report with definitions, methods, actual metrics and plots.
+- [Executed notebook](naive-bayes-and-clustering.ipynb)
+- [PDF report](naive-bayes-and-clustering-report.pdf) with definitions, methods, metrics, and plots
 - `data/`: original labelled UCI Chess data and two generated synthetic CSVs.
 - [Shared data](../data/): original Bank Marketing CSV and exact course Chess transactions.
 - `results/`: metrics, CV results, predictions, class reports, mapping, assignments, linkage tables and ten PNG figures.
@@ -18,7 +18,7 @@ Open a terminal in `labs/lab-10` after cloning the repository. Keep the notebook
 
 ```bash
 python -m pip install -r requirements.txt
-python run_notebook.py Naive_Bayes_and_Clustering_Gyan_Chandra_CS23I1053.ipynb
+python run_notebook.py naive-bayes-and-clustering.ipynb
 ```
 
 Alternatively, open the notebook in Jupyter or VS Code and select **Run All**.

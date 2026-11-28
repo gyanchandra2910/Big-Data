@@ -5,9 +5,9 @@ An end semester project for **Analytics and Systems of Big Data**, IIITDM Kanche
 
 We use UNSW-NB15 to mine traffic patterns, compare intrusion classifiers, select features with a genetic algorithm and group similar flows.
 
-- [Executed notebook](Network_Traffic_Project.ipynb)
-- [Extended submission notebook](Network_Traffic_Submission.ipynb) with the Bucket Brigade classifier and divisive clustering
-- [Final report](Project_Report.pdf)
+- [Executed notebook](network-traffic-analysis.ipynb)
+- [Extended submission notebook](network-traffic-extended-submission.ipynb) with the Bucket Brigade classifier and divisive clustering
+- [Final report](network-traffic-report.pdf)
 - [Detailed project README](README_DETAILED.md)
 
 Random Forest was selected on validation and achieved **87.12% test accuracy**, **0.8649 macro F1** and **0.9814 ROC-AUC**.

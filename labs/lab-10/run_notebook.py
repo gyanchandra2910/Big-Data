@@ -50,7 +50,10 @@ def run(path):
     return nb
 
 if __name__=='__main__':
-    default=next(Path.cwd().glob('Naive_Bayes_and_Clustering_*.ipynb'),None)
-    target=Path(sys.argv[1]) if len(sys.argv)>1 else default
-    if target is None:raise SystemExit('Pass the assignment notebook path.')
+    default = Path('naive-bayes-and-clustering.ipynb')
+    if not default.is_file():
+        default = next(Path.cwd().glob('Naive_Bayes_and_Clustering_*.ipynb'), None)
+    target = Path(sys.argv[1]) if len(sys.argv) > 1 else default
+    if target is None:
+        raise SystemExit('Pass the assignment notebook path.')
     run(target)

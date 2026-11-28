@@ -4,12 +4,12 @@ This project studies normal and attack flows in UNSW-NB15. Frequent pattern mini
 
 | File | Purpose |
 |---|---|
-| [Notebook](Network_Traffic_Project.ipynb) | Complete project with saved tables and figures |
-| [Report](Project_Report.pdf) | PDF with measured results |
-| [LaTeX source](Report_LaTeX/main.tex) | Editable report and original plot assets in its `images` folder |
+| [Notebook](network-traffic-analysis.ipynb) | Complete project with saved tables and figures |
+| [Report](network-traffic-report.pdf) | PDF with measured results |
+| [LaTeX source](report/main.tex) | Editable report and original plot assets in its `images` folder |
 | [Dependencies](requirements.txt) | Base Python packages for the notebook |
 
-Compile the report from `Report_LaTeX/`. Its cover uses the [shared institute logo](../assets/iiitdm-logo.png).
+Compile the report from `report/`. Its cover uses the [shared institute logo](../assets/iiitdm-logo.png).
 
 ## Run the notebook
 
